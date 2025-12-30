@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\manue\\Desktop\\ITAM_Project\\ITAM_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF592A92-E688-475F-B551-997FF4808460}|ITAM.API\\ITAM.API.csproj|c:\\users\\manue\\desktop\\itam_project\\itam_system\\itam.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF592A92-E688-475F-B551-997FF4808460}|ITAM.API\\ITAM.API.csproj|solutionrelative:itam.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF592A92-E688-475F-B551-997FF4808460}|ITAM.API\\ITAM.API.csproj|c:\\users\\manue\\desktop\\itam_project\\itam_system\\itam.api\\controllers\\assetscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF592A92-E688-475F-B551-997FF4808460}|ITAM.API\\ITAM.API.csproj|solutionrelative:itam.api\\controllers\\assetscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF592A92-E688-475F-B551-997FF4808460}|ITAM.API\\ITAM.API.csproj|c:\\users\\manue\\desktop\\itam_project\\itam_system\\itam.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF592A92-E688-475F-B551-997FF4808460}|ITAM.API\\ITAM.API.csproj|solutionrelative:itam.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF592A92-E688-475F-B551-997FF4808460}|ITAM.API\\ITAM.API.csproj|c:\\users\\manue\\desktop\\itam_project\\itam_system\\itam.api\\itam.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FF592A92-E688-475F-B551-997FF4808460}|ITAM.API\\ITAM.API.csproj|solutionrelative:itam.api\\itam.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITAM.API.csproj",
+              "DocumentMoniker": "C:\\Users\\manue\\Desktop\\ITAM_Project\\ITAM_System\\ITAM.API\\ITAM.API.csproj",
+              "RelativeDocumentMoniker": "ITAM.API\\ITAM.API.csproj",
+              "ToolTip": "C:\\Users\\manue\\Desktop\\ITAM_Project\\ITAM_System\\ITAM.API\\ITAM.API.csproj",
+              "RelativeToolTip": "ITAM.API\\ITAM.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T02:50:50.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\manue\\Desktop\\ITAM_Project\\ITAM_System\\ITAM.API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "ITAM.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\manue\\Desktop\\ITAM_Project\\ITAM_System\\ITAM.API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "ITAM.API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwF0AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:18:58.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AssetsController.cs",
+              "DocumentMoniker": "C:\\Users\\manue\\Desktop\\ITAM_Project\\ITAM_System\\ITAM.API\\Controllers\\AssetsController.cs",
+              "RelativeDocumentMoniker": "ITAM.API\\Controllers\\AssetsController.cs",
+              "ToolTip": "C:\\Users\\manue\\Desktop\\ITAM_Project\\ITAM_System\\ITAM.API\\Controllers\\AssetsController.cs",
+              "RelativeToolTip": "ITAM.API\\Controllers\\AssetsController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwFgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:59:22.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\manue\\Desktop\\ITAM_Project\\ITAM_System\\ITAM.API\\Program.cs",
+              "RelativeDocumentMoniker": "ITAM.API\\Program.cs",
+              "ToolTip": "C:\\Users\\manue\\Desktop\\ITAM_Project\\ITAM_System\\ITAM.API\\Program.cs",
+              "RelativeToolTip": "ITAM.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:52:27.825Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
